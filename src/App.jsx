@@ -3,6 +3,7 @@ import Home from './pages/Home'
 import Login from './pages/Login'
 import SignUp from './pages/SignUp'
 import Dashboard from './pages/Dashboard'
+import Progress from './pages/Progress'
 import Subject from './pages/Subject'
 import TopicList from './pages/TopicList'
 import Quiz from './pages/Quiz'
@@ -11,8 +12,7 @@ import AdminLogin from './pages/AdminLogin'
 import AdminPanel from './pages/AdminPanel'
 import ProtectedRoute from './components/ProtectedRoute'
 import AdminProtectedRoute from './components/AdminProtectedRoute'
-
-const student = (element) => <ProtectedRoute>{element}</ProtectedRoute>
+import StudentLayout from './components/StudentLayout'
 
 export default function App() {
   return (
@@ -20,11 +20,20 @@ export default function App() {
       <Route path="/" element={<Home />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
-      <Route path="/dashboard" element={student(<Dashboard />)} />
-      <Route path="/subject/:subjectId" element={student(<Subject />)} />
-      <Route path="/subject/:subjectId/:unit/:quizType" element={student(<TopicList />)} />
-      <Route path="/quiz/:subjectId/:unit/:quizType/:topicId" element={student(<Quiz />)} />
-      <Route path="/report/:attemptId" element={student(<Report />)} />
+      <Route
+        element={
+          <ProtectedRoute>
+            <StudentLayout />
+          </ProtectedRoute>
+        }
+      >
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/progress" element={<Progress />} />
+        <Route path="/subject/:subjectId" element={<Subject />} />
+        <Route path="/subject/:subjectId/:unit/:quizType" element={<TopicList />} />
+        <Route path="/quiz/:subjectId/:unit/:quizType/:topicId" element={<Quiz />} />
+        <Route path="/report/:attemptId" element={<Report />} />
+      </Route>
       <Route path="/admin" element={<AdminLogin />} />
       <Route
         path="/admin/panel"

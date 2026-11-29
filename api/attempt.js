@@ -1,5 +1,6 @@
 import { getUser, db, eq, inList } from './_lib/supabase.js'
 import { getSubject, findTopic, QUIZ_TARGETS } from '../src/constants/syllabus.js'
+import { awardAchievements } from './_lib/achievements.js'
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 const MARKS = ['got_it', 'needs_work']
@@ -17,7 +18,7 @@ async function loadOwnAttempt(id, userId) {
 }
 
 async function createAttempt(req, res, user) {
-  const { subject: subjectParam, unit, quizType, topicId, answers } = req.body || {}
+  const { subject: subjectParam, unit, quizType, topicId, answers, durationSeconds } = req.body || {}
   const subject = getSubject(subjectParam)
   const topic = subject && QUIZ_TARGETS[quizType] ? findTopic(subject, unit, quizType, topicId) : null
   if (!topic) return res.status(400).json({ error: 'Unknown topic' })
@@ -53,10 +54,14 @@ async function createAttempt(req, res, user) {
       quiz_type: quizType,
       topic: topic.name,
       score: computeScore(items),
-      answers: { items },
+      answers: {
+        items,
+        duration_seconds: Number.isFinite(durationSeconds) ? Math.min(Math.max(Math.round(durationSeconds), 0), 86400) : null,
+      },
     },
   })
-  return res.status(201).json({ data: { id: row.id } })
+  const newAchievements = await awardAchievements(user.id)
+  return res.status(201).json({ data: { id: row.id, newAchievements } })
 }
 
 async function getAttempt(req, res, user) {
@@ -103,7 +108,8 @@ async function markAttempt(req, res, user) {
     prefer: 'return=minimal',
     body: { score, answers: { ...attempt.answers, items } },
   })
-  return res.status(200).json({ data: { score } })
+  const newAchievements = await awardAchievements(user.id)
+  return res.status(200).json({ data: { score, newAchievements } })
 }
 
 export default async function handler(req, res) {

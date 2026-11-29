@@ -49,10 +49,10 @@ development_status:
   2-4-mcq-subjective-quiz-taking-submission: review
   epic-2-retrospective: optional
 
-  epic-3: backlog
-  3-1-post-quiz-performance-report: backlog
-  3-2-performance-dashboard-study-plan-achievements: backlog
-  3-3-cere-ai-chatbot-widget: backlog
+  epic-3: in-progress
+  3-1-post-quiz-performance-report: review
+  3-2-performance-dashboard-study-plan-achievements: review
+  3-3-cere-ai-chatbot-widget: review
   epic-3-retrospective: optional
 
   epic-4: backlog

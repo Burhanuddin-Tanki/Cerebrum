@@ -27,6 +27,7 @@ export default function Quiz() {
   const [answers, setAnswers] = useState({})
   const [line, setLine] = useState(0)
   const latestRequest = useRef(0)
+  const startedAt = useRef(0)
 
   const load = useCallback(async () => {
     if (!hasTopic) return
@@ -48,6 +49,7 @@ export default function Quiz() {
       }
       setQuestions(result.data.questions)
       setAnswers({})
+      startedAt.current = Date.now()
       setStatus('ready')
     } catch {
       if (requestId !== latestRequest.current) return
@@ -95,10 +97,17 @@ export default function Quiz() {
     try {
       const result = await apiFetch('/api/attempt', {
         method: 'POST',
-        body: JSON.stringify({ subject: id, unit: unit.unit, quizType, topicId, answers }),
+        body: JSON.stringify({
+          subject: id,
+          unit: unit.unit,
+          quizType,
+          topicId,
+          answers,
+          durationSeconds: (Date.now() - startedAt.current) / 1000,
+        }),
       })
       if (result.error) throw new Error(result.error)
-      navigate(`/report/${result.data.id}`)
+      navigate(`/report/${result.data.id}`, { state: { newAchievements: result.data.newAchievements || [] } })
     } catch (err) {
       setError(err.message || 'Could not save your quiz. Try submitting again.')
       setStatus('ready')

@@ -35,7 +35,7 @@ Return only JSON in this shape:
 {"questions":[{"type":"mcq","question":"...","options":["...","...","...","..."],"correct_answer":"...","explanation":"...","difficulty":"easy"}]}`
 }
 
-async function callGemini(model, prompt) {
+async function callGemini(model, { system, messages, json, temperature }) {
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
     {
@@ -43,11 +43,9 @@ async function callGemini(model, prompt) {
       signal: AbortSignal.timeout(LLM_TIMEOUT_MS),
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
       body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.8,
-        },
+        ...(system ? { systemInstruction: { parts: [{ text: system }] } } : {}),
+        contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.text }] })),
+        generationConfig: { temperature, ...(json ? { responseMimeType: 'application/json' } : {}) },
       }),
     }
   )
@@ -58,21 +56,42 @@ async function callGemini(model, prompt) {
   return text
 }
 
-async function callGroq(prompt) {
+async function callGroq({ system, messages, json, temperature }) {
   const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     signal: AbortSignal.timeout(LLM_TIMEOUT_MS),
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.GROQ_API_KEY}` },
     body: JSON.stringify({
       model: GROQ_MODEL,
-      messages: [{ role: 'user', content: prompt }],
-      response_format: { type: 'json_object' },
-      temperature: 0.7,
+      messages: [
+        ...(system ? [{ role: 'system', content: system }] : []),
+        ...messages.map((m) => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: m.text })),
+      ],
+      ...(json ? { response_format: { type: 'json_object' } } : {}),
+      temperature,
     }),
   })
   const body = await res.json()
   if (!res.ok) throw new Error(`Groq ${res.status}: ${body?.error?.message}`)
   return body?.choices?.[0]?.message?.content || ''
+}
+
+// Tries each model in turn; `accept` can throw to reject an unusable answer and move on.
+export async function runLLM({ system, messages, json = false, temperature = 0.7 }, accept = (text) => text) {
+  const options = { system, messages, json, temperature }
+  const attempts = GEMINI_MODELS.map((model) => () => callGemini(model, options))
+  if (process.env.GROQ_API_KEY) attempts.push(() => callGroq(options))
+
+  let lastError
+  for (const attempt of attempts) {
+    try {
+      return accept(await attempt())
+    } catch (err) {
+      lastError = err
+      console.error('LLM attempt failed, trying next:', err.message)
+    }
+  }
+  throw lastError
 }
 
 function parseQuestions(text) {
@@ -106,21 +125,10 @@ export function normalizeQuestion(raw) {
   return { type, question, options, correct_answer: correct, explanation, difficulty }
 }
 
-export async function generateQuestions(params) {
-  const prompt = buildPrompt(params)
-  const attempts = GEMINI_MODELS.map((model) => () => callGemini(model, prompt))
-  if (process.env.GROQ_API_KEY) attempts.push(() => callGroq(prompt))
-
-  let lastError
-  for (const attempt of attempts) {
-    try {
-      const questions = parseQuestions(await attempt()).map(normalizeQuestion).filter(Boolean)
-      if (questions.length) return questions
-      lastError = new Error('LLM returned no usable questions')
-    } catch (err) {
-      lastError = err
-      console.error('LLM attempt failed, trying next:', err.message)
-    }
-  }
-  throw lastError
+export function generateQuestions(params) {
+  return runLLM({ messages: [{ role: 'user', text: buildPrompt(params) }], json: true, temperature: 0.8 }, (text) => {
+    const questions = parseQuestions(text).map(normalizeQuestion).filter(Boolean)
+    if (!questions.length) throw new Error('LLM returned no usable questions')
+    return questions
+  })
 }

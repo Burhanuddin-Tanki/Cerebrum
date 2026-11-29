@@ -3,17 +3,19 @@ import { apiFetch } from '../lib/apiClient'
 
 export const topicKey = (subjectCode, unit, quizType, topicName) => `${subjectCode}|${unit}|${quizType}|${topicName}`
 
+const EMPTY = { attempts: [], streak: { current: 0, longest: 0, activeToday: false }, achievements: [] }
+
 export function useProgress() {
-  const [state, setState] = useState({ attempts: [], loading: true, error: '' })
+  const [state, setState] = useState({ ...EMPTY, loading: true, error: '' })
 
   useEffect(() => {
     let alive = true
     apiFetch('/api/progress')
       .then((r) => {
         if (!alive) return
-        setState(r.error ? { attempts: [], loading: false, error: r.error } : { attempts: r.data, loading: false, error: '' })
+        setState(r.error ? { ...EMPTY, loading: false, error: r.error } : { ...r.data, loading: false, error: '' })
       })
-      .catch(() => alive && setState({ attempts: [], loading: false, error: 'Could not reach the server' }))
+      .catch(() => alive && setState({ ...EMPTY, loading: false, error: 'Could not reach the server' }))
     return () => {
       alive = false
     }
@@ -35,11 +37,21 @@ export function latestByTopic(attempts) {
 }
 
 export function scoreTone(score) {
-  if (score >= 80) return 'good'
+  if (score > 80) return 'good'
   if (score >= 60) return 'okay'
   return 'weak'
 }
 
 export function formatDate(iso) {
   return new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' })
+}
+
+export function formatDateTime(iso) {
+  return new Date(iso).toLocaleString('en-IN', {
+    day: 'numeric',
+    month: 'short',
+    hour: 'numeric',
+    minute: '2-digit',
+    timeZone: 'Asia/Kolkata',
+  })
 }

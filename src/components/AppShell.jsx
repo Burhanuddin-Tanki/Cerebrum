@@ -14,11 +14,14 @@ export default function AppShell({ children }) {
       <header className="topbar">
         <div className="container topbar-inner">
           <Link to="/dashboard" className="brand">
-            <span aria-hidden="true">🧠</span> Cerebrum
+            <span aria-hidden="true">🧠</span> <span className="brand-text">Cerebrum</span>
           </Link>
           <nav className="topbar-nav">
             <NavLink to="/dashboard" className="topbar-link">
-              Subjects
+              Dashboard
+            </NavLink>
+            <NavLink to="/progress" className="topbar-link">
+              Progress
             </NavLink>
             <button type="button" className="btn btn-small btn-secondary" onClick={handleLogout}>
               Log out
