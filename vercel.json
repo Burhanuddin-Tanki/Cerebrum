@@ -1,6 +1,7 @@
 {
   "functions": {
-    "api/quiz.js": { "maxDuration": 120 }
+    "api/quiz.js": { "maxDuration": 120 },
+    "api/admin/seed.js": { "maxDuration": 120 }
   },
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },

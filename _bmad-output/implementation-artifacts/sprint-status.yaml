@@ -55,7 +55,7 @@ development_status:
   3-3-cere-ai-chatbot-widget: review
   epic-3-retrospective: optional
 
-  epic-4: backlog
-  4-1-question-bank-crud-topic-pre-seeding: backlog
-  4-2-student-record-search: backlog
+  epic-4: in-progress
+  4-1-question-bank-crud-topic-pre-seeding: review
+  4-2-student-record-search: review
   epic-4-retrospective: optional

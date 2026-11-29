@@ -22,7 +22,7 @@ export default function Dashboard() {
     supabase.auth.getSession().then(({ data }) => setUser(data.session?.user || null))
   }, [])
 
-  const name = user?.email?.split('@')[0] || ''
+  const name = user?.user_metadata?.full_name?.split(' ')[0] || user?.email?.split('@')[0] || ''
   const unseen = useMemo(() => (loading ? [] : unseenRecent(user?.id, achievements)), [loading, user, achievements])
   const closeOverlay = () => {
     markSeen(user?.id, unseen)

@@ -1,6 +1,10 @@
 import jwt from 'jsonwebtoken'
 
 export default function handler(req, res) {
+  if (req.method === 'DELETE') {
+    res.setHeader('Set-Cookie', 'admin_token=; HttpOnly; Path=/; Max-Age=0; SameSite=Strict; Secure')
+    return res.status(200).json({ data: { ok: true } })
+  }
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' })
   }

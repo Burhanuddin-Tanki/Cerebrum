@@ -4,6 +4,7 @@ import { supabase } from '../lib/supabaseClient'
 
 export default function SignUp() {
   const navigate = useNavigate()
+  const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
@@ -16,7 +17,11 @@ export default function SignUp() {
     setInfo('')
     setLoading(true)
 
-    const { data, error: signUpError } = await supabase.auth.signUp({ email, password })
+    const { data, error: signUpError } = await supabase.auth.signUp({
+      email,
+      password,
+      options: { data: { full_name: name.trim() } },
+    })
 
     if (signUpError) {
       const isDuplicate =
@@ -49,6 +54,20 @@ export default function SignUp() {
           {info && <div className="info-msg">{info}</div>}
           <form onSubmit={handleSubmit}>
             <div className="form-group">
+              <label htmlFor="name">Full name</label>
+              <input
+                id="name"
+                type="text"
+                placeholder="Aryan Sharma"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                required
+                maxLength={80}
+                autoComplete="name"
+                autoFocus
+              />
+            </div>
+            <div className="form-group">
               <label htmlFor="email">Email</label>
               <input
                 id="email"
@@ -57,7 +76,6 @@ export default function SignUp() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                autoFocus
               />
             </div>
             <div className="form-group">

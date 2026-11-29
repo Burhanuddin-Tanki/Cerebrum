@@ -1,16 +1,61 @@
+import { useCallback, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { apiFetch } from '../lib/apiClient'
+import QuestionBank from '../components/admin/QuestionBank'
+import StudentSearch from '../components/admin/StudentSearch'
+
+const TABS = [
+  { id: 'questions', label: '📚 Question bank' },
+  { id: 'students', label: '👩‍🎓 Students' },
+]
+
 export default function AdminPanel() {
+  const navigate = useNavigate()
+  const [tab, setTab] = useState('questions')
+
+  // Any 401 means the 4h admin session ran out.
+  const api = useCallback(
+    async (path, options) => {
+      const r = await apiFetch(path, options).catch(() => ({ error: 'Could not reach the server' }))
+      if (r.error === 'unauthorized') {
+        navigate('/admin', { replace: true })
+        return null
+      }
+      return r
+    },
+    [navigate]
+  )
+
+  async function logout() {
+    await apiFetch('/api/admin/login', { method: 'DELETE' }).catch(() => {})
+    navigate('/admin', { replace: true })
+  }
+
   return (
-    <div style={{ minHeight: '100vh', padding: '2rem 1rem' }}>
-      <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-        <span className="logo">🧠 Cerebrum Admin</span>
-        <div className="card" style={{ textAlign: 'center', padding: '4rem 2rem' }}>
-          <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>🛠️</div>
-          <h2 style={{ fontSize: '1.4rem', marginBottom: '0.5rem' }}>Admin Panel coming in Epic 4</h2>
-          <p style={{ color: 'var(--muted)' }}>
-            Question bank CRUD and student records will appear here.
-          </p>
+    <div className="app">
+      <header className="topbar">
+        <div className="container topbar-inner">
+          <span className="brand">
+            <span aria-hidden="true">🧠</span> <span className="brand-text">Cerebrum</span> <span className="pill">Admin</span>
+          </span>
+          <nav className="topbar-nav">
+            {TABS.map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                className={`tab ${tab === t.id ? 'tab-active' : ''}`}
+                onClick={() => setTab(t.id)}
+              >
+                {t.label}
+              </button>
+            ))}
+            <button type="button" className="btn btn-small btn-secondary" onClick={logout}>
+              Log out
+            </button>
+          </nav>
         </div>
-      </div>
+      </header>
+      <main className="container page">{tab === 'questions' ? <QuestionBank api={api} /> : <StudentSearch api={api} />}</main>
     </div>
   )
 }
