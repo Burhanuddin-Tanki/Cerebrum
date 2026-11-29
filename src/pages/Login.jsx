@@ -17,7 +17,7 @@ export default function Login() {
     const { error: loginError } = await supabase.auth.signInWithPassword({ email, password })
 
     if (loginError) {
-      setError('Incorrect email or password')
+      setError('Incorrect email or password.')
       setLoading(false)
       return
     }
@@ -26,35 +26,46 @@ export default function Login() {
   }
 
   return (
-    <div>
-      <h1>Log In</h1>
-      <form onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="email">Email</label>
-          <input
-            id="email"
-            type="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            required
-          />
+    <div className="page-center">
+      <div className="auth-box">
+        <span className="logo">⚡ Cerebrum</span>
+        <h1>Welcome back</h1>
+        <p className="subtitle">Log in to your account.</p>
+        <div className="card">
+          {error && <div className="error-msg">{error}</div>}
+          <form onSubmit={handleSubmit}>
+            <div className="form-group">
+              <label htmlFor="email">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="you@college.edu"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+                autoFocus
+              />
+            </div>
+            <div className="form-group">
+              <label htmlFor="password">Password</label>
+              <input
+                id="password"
+                type="password"
+                placeholder="Your password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+              />
+            </div>
+            <button type="submit" disabled={loading}>
+              {loading ? 'Logging in…' : 'Log in'}
+            </button>
+          </form>
         </div>
-        <div>
-          <label htmlFor="password">Password</label>
-          <input
-            id="password"
-            type="password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            required
-          />
-        </div>
-        {error && <p style={{ color: 'red' }}>{error}</p>}
-        <button type="submit" disabled={loading}>
-          {loading ? 'Logging in...' : 'Log In'}
-        </button>
-      </form>
-      <p>Don&apos;t have an account? <Link to="/signup">Sign up</Link></p>
+        <p className="auth-footer">
+          Don&apos;t have an account? <Link to="/signup">Sign up</Link>
+        </p>
+      </div>
     </div>
   )
 }
