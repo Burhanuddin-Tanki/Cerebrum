@@ -34,7 +34,7 @@ export default function AdminLogin() {
   return (
     <div className="page-center">
       <div className="auth-box">
-        <span className="logo">⚡ Cerebrum</span>
+        <span className="logo">🧠 Cerebrum</span>
         <h1>Admin access</h1>
         <p className="subtitle">Restricted to administrators.</p>
         <div className="card">

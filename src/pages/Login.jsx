@@ -28,7 +28,7 @@ export default function Login() {
   return (
     <div className="page-center">
       <div className="auth-box">
-        <span className="logo">⚡ Cerebrum</span>
+        <Link to="/" className="logo" style={{ textDecoration: 'none' }}>🧠 Cerebrum</Link>
         <h1>Welcome back</h1>
         <p className="subtitle">Log in to your account.</p>
         <div className="card">

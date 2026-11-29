@@ -1,0 +1,1892 @@
+{
+  "institution": "Symbiosis University of Applied Sciences (Indore)",
+  "programme": "B.Tech. CSIT",
+  "semester": 1,
+  "minimums": {
+    "theory_topic_quiz": 20,
+    "practical_task_quiz": 10,
+    "skill_task_quiz": 10
+  },
+  "subjects": [
+    {
+      "id": "AM",
+      "name": "Applied Mathematics",
+      "full_name": "Applied Mathematics - I",
+      "course_code": "not stated in CCP",
+      "units": [
+        {
+          "unit": 1,
+          "title": "Elementary Concepts of Matrices",
+          "theory_topics": [
+            {
+              "id": "AM-T-U1-01",
+              "title": "Rank of a Matrix"
+            },
+            {
+              "id": "AM-T-U1-02",
+              "title": "Echelon Form"
+            },
+            {
+              "id": "AM-T-U1-03",
+              "title": "Normal Form of a Matrix"
+            },
+            {
+              "id": "AM-T-U1-04",
+              "title": "PAQ Forms"
+            },
+            {
+              "id": "AM-T-U1-05",
+              "title": "System of Homogeneous and Non-Homogeneous Equations: Consistency and Solutions"
+            },
+            {
+              "id": "AM-T-U1-06",
+              "title": "Eigen Values and Eigen Vectors"
+            },
+            {
+              "id": "AM-T-U1-07",
+              "title": "Cayley-Hamilton Theorem"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "AM-P1",
+              "title": "Basic operations on matrices in Scilab",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P2",
+              "title": "Write a program to find rank and nullity of a matrix",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P3",
+              "title": "Find (i) Echelon form (ii) Normal form; using Scilab code, find eigen values and eigen vectors",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "AM-S1",
+              "title": "Skill of formulation of Mathematical Model based on Matrices: Applications of principles of matrices",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-S2",
+              "title": "Skill of Solution of Mathematical Model: Applications of numerical methods for the solution of system of equations",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 2,
+          "title": "Numerical Methods",
+          "theory_topics": [
+            {
+              "id": "AM-T-U2-01",
+              "title": "Gauss Elimination Method"
+            },
+            {
+              "id": "AM-T-U2-02",
+              "title": "Gauss Jordan Method"
+            },
+            {
+              "id": "AM-T-U2-03",
+              "title": "Gauss Jacobi Method"
+            },
+            {
+              "id": "AM-T-U2-04",
+              "title": "Gauss Seidel Method"
+            },
+            {
+              "id": "AM-T-U2-05",
+              "title": "Crout's Triangularization Method"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "AM-P4",
+              "title": "Programming for Gauss elimination and Gauss Jordan method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P5",
+              "title": "Programming for Gauss Jacobi and Gauss Seidel method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P6",
+              "title": "Programming for Crout's triangularization method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "AM-S3",
+              "title": "Skill of Data Prediction Using Matrices: Predict the future behavior of the data using the concepts of matrices",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 3,
+          "title": "Ordinary Differential Equation",
+          "theory_topics": [
+            {
+              "id": "AM-T-U3-01",
+              "title": "Homogeneous Differential Equations"
+            },
+            {
+              "id": "AM-T-U3-02",
+              "title": "Equations Reducible to Homogeneous Form"
+            },
+            {
+              "id": "AM-T-U3-03",
+              "title": "Applications of Differential Equations of First Order"
+            },
+            {
+              "id": "AM-T-U3-04",
+              "title": "Taylor's Series Method"
+            },
+            {
+              "id": "AM-T-U3-05",
+              "title": "Picard's Method"
+            },
+            {
+              "id": "AM-T-U3-06",
+              "title": "Euler's Method"
+            },
+            {
+              "id": "AM-T-U3-07",
+              "title": "Euler's Modified Method"
+            },
+            {
+              "id": "AM-T-U3-08",
+              "title": "Runge-Kutta Method"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "AM-P7",
+              "title": "Demonstrate the different methods for defining a function in Scilab",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P8",
+              "title": "Find the numerical values of ordinary derivative of a function",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P9",
+              "title": "Using the Scilab code, solve ordinary differential equations",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "AM-S4",
+              "title": "Skill of formulation of Differential equations model: Applications of ordinary differential equations",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 4,
+          "title": "Linear Differential Equations of Higher Order",
+          "theory_topics": [
+            {
+              "id": "AM-T-U4-01",
+              "title": "Definition and Complete Solution"
+            },
+            {
+              "id": "AM-T-U4-02",
+              "title": "Operator D"
+            },
+            {
+              "id": "AM-T-U4-03",
+              "title": "Rules for Finding the Complementary Function"
+            },
+            {
+              "id": "AM-T-U4-04",
+              "title": "Inverse Operator"
+            },
+            {
+              "id": "AM-T-U4-05",
+              "title": "Rules for Finding the Particular Integral"
+            },
+            {
+              "id": "AM-T-U4-06",
+              "title": "Working Procedure"
+            },
+            {
+              "id": "AM-T-U4-07",
+              "title": "Simultaneous Differential Equations"
+            },
+            {
+              "id": "AM-T-U4-08",
+              "title": "Numerical Solution using Runge-Kutta Method"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "AM-P10",
+              "title": "Programming for Euler's method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P11",
+              "title": "Programming for Euler's modified method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P12",
+              "title": "Programming for Runge-Kutta method",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "AM-S5",
+              "title": "Skill of Solution of Differential equations model: Applications of numerical methods for the solution of differential equations",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 5,
+          "title": "Boolean Algebra & Graph Theory",
+          "theory_topics": [
+            {
+              "id": "AM-T-U5-01",
+              "title": "Algebra of Logic"
+            },
+            {
+              "id": "AM-T-U5-02",
+              "title": "Boolean Algebra"
+            },
+            {
+              "id": "AM-T-U5-03",
+              "title": "Principle of Duality"
+            },
+            {
+              "id": "AM-T-U5-04",
+              "title": "Basic Theorems"
+            },
+            {
+              "id": "AM-T-U5-05",
+              "title": "Boolean Expressions and Functions"
+            },
+            {
+              "id": "AM-T-U5-06",
+              "title": "Elementary Concept of Graph Theory"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "AM-P13",
+              "title": "Defining Boolean function in Scilab",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P14",
+              "title": "Find the truth table of Boolean expressions and functions",
+              "tool": "Scilab",
+              "ccp_note": ""
+            },
+            {
+              "id": "AM-P15",
+              "title": "Verification of basic laws of Boolean algebra",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "AM-S6",
+              "title": "Skill of Handling Boolean functions: Applications of Boolean Algebra and Graph Theory",
+              "tool": "Scilab",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        }
+      ]
+    },
+    {
+      "id": "WT",
+      "name": "Web Technology",
+      "full_name": "Web Technology",
+      "course_code": "BTCS0102",
+      "units": [
+        {
+          "unit": 1,
+          "title": "Internetworking Concepts",
+          "theory_topics": [
+            {
+              "id": "WT-T-U1-01",
+              "title": "Internetworking Concepts, Architecture and Protocols (with History of the Internet)"
+            },
+            {
+              "id": "WT-T-U1-02",
+              "title": "N-tier Architecture"
+            },
+            {
+              "id": "WT-T-U1-03",
+              "title": "Uniform Resource Locator (URL) and its Format"
+            },
+            {
+              "id": "WT-T-U1-04",
+              "title": "HTTP: Features and Request-Response Model"
+            },
+            {
+              "id": "WT-T-U1-05",
+              "title": "HTTPS"
+            },
+            {
+              "id": "WT-T-U1-06",
+              "title": "World Wide Web (WWW)"
+            },
+            {
+              "id": "WT-T-U1-07",
+              "title": "File Transfer Protocol (FTP)"
+            },
+            {
+              "id": "WT-T-U1-08",
+              "title": "Domain Name Server (DNS)"
+            },
+            {
+              "id": "WT-T-U1-09",
+              "title": "Working of Web Browser and Web Server"
+            },
+            {
+              "id": "WT-T-U1-10",
+              "title": "Services of Web Server"
+            },
+            {
+              "id": "WT-T-U1-11",
+              "title": "Deployment of Web Server"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "WT-P1",
+              "title": "Study of Internetworking Concepts, N-Tier Architecture, URL Format, and DNS Resolution",
+              "tool": "XAMPP Server",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "WT-S1",
+              "title": "Explore HTTP Requests Using Browser Developer Tools",
+              "tool": "Browser / XAMPP",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S2",
+              "title": "Investigating Domain Name Resolution Using DNS Lookup",
+              "tool": "Web Browser / FileZilla",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 2,
+          "title": "Web Design",
+          "theory_topics": [
+            {
+              "id": "WT-T-U2-01",
+              "title": "Web Site Design Principles"
+            },
+            {
+              "id": "WT-T-U2-02",
+              "title": "Planning the Site and Navigation"
+            },
+            {
+              "id": "WT-T-U2-03",
+              "title": "HTML: Formatting, Fonts, Commenting Code, Color, Hyperlinks, Lists, Tables, Images, Forms"
+            },
+            {
+              "id": "WT-T-U2-04",
+              "title": "XHTML: Meta Tags, Character Entities, Frames and Frame Sets"
+            },
+            {
+              "id": "WT-T-U2-05",
+              "title": "Overview and Features of HTML5"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "WT-P2",
+              "title": "Study of HTTP/HTTPS Protocol and the Request-Response Model, File Transfer Protocol (FTP) and Deployment of a Web Server",
+              "tool": "Web Browser, FileZilla",
+              "ccp_note": "placed here as labelled in the CCP; content relates to Unit 1"
+            },
+            {
+              "id": "WT-P3",
+              "title": "Design web pages for your college (courses, departments, faculties, library etc.) using HTML tags; design a class timetable using the table tag; design a form using the form tag; design a login form",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-P4",
+              "title": "Create a Student feedback form (textbox, text area, checkbox, radio button, select box etc.); create your resume using HTML tags with colors, text, links, sizes and other tags studied",
+              "tool": "VS Code",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "WT-S3",
+              "title": "Design Home page of university website with common university information and links for Department, Library, Internship and Exam etc.",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S4",
+              "title": "Design and develop a multi-page university website: pages for departments, Library, Internship, Exam etc., with navigation between the Home page and academic/administrative pages",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S5",
+              "title": "Design the form to register for internship department wise; design the form for login",
+              "tool": "VS Code",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 3,
+          "title": "Cascading Style Sheet",
+          "theory_topics": [
+            {
+              "id": "WT-T-U3-01",
+              "title": "Basics of CSS (CSS2 and CSS3)"
+            },
+            {
+              "id": "WT-T-U3-02",
+              "title": "Extensible Markup Language (XML): Elements, Attributes and Entity Declarations"
+            },
+            {
+              "id": "WT-T-U3-03",
+              "title": "Document Type Definition (DTD): Building Blocks, Elements, Attributes and Entity"
+            },
+            {
+              "id": "WT-T-U3-04",
+              "title": "Basics of Document Object Model (DOM)"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "WT-P5",
+              "title": "Design a web page of your home town with attractive background color, text color, an image, font etc. using CSS; use Inline CSS to format your resume",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-P6",
+              "title": "Use External CSS to format your class timetable; use External, Internal and Inline CSS on the college web page; create an XML file to store student information (Enrollment Number, Name, Mobile Number, Email Id)",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-P7",
+              "title": "Create DTD for the XML file; create XML Schema for it; create XSL file to convert the XML file into XHTML",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-P8",
+              "title": "Develop a JavaScript to display today's date; develop a simple calculator for addition, subtraction, multiplication and division using JavaScript",
+              "tool": "VS Code",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 4 (JavaScript)"
+            },
+            {
+              "id": "WT-P9",
+              "title": "HTML page with JavaScript that takes an integer and tells whether it is odd or even; HTML form with Name, Email, Mobile No, Gender, Favorite Color and a button that combines and displays the information in a textbox",
+              "tool": "VS Code",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 4 (JavaScript)"
+            },
+            {
+              "id": "WT-P10",
+              "title": "Implement Client-Side Validation in Student Feedback and Login Forms using HTML and JavaScript",
+              "tool": "VS Code",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 4 (JavaScript)"
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "WT-S6",
+              "title": "Apply attractive background color, text color, an image, font etc. using CSS on the university website",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S7",
+              "title": "Apply animation on images and text using CSS; create an XML file to store internship student information (Enrollment Number, Name, Mobile Number, Email Id)",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S8",
+              "title": "Create DTD for the XML file to validate it; create XSL file to convert the XML file into XHTML",
+              "tool": "VS Code",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 4,
+          "title": "JavaScript",
+          "theory_topics": [
+            {
+              "id": "WT-T-U4-01",
+              "title": "JavaScript Introduction, Variables and Data Types"
+            },
+            {
+              "id": "WT-T-U4-02",
+              "title": "JavaScript Functions, Conditional Statements, Loops and Operators"
+            },
+            {
+              "id": "WT-T-U4-03",
+              "title": "JavaScript Arrays and Objects"
+            },
+            {
+              "id": "WT-T-U4-04",
+              "title": "JavaScript Forms and Validation"
+            },
+            {
+              "id": "WT-T-U4-05",
+              "title": "Ajax: Introduction, Advantages and Disadvantages, Purpose"
+            },
+            {
+              "id": "WT-T-U4-06",
+              "title": "Ajax-based Web Applications and Alternatives of Ajax"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "WT-P11",
+              "title": "Create an HTML page with textboxes and a submit button; write a PHP program to display this information on another page",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 5 (PHP)"
+            },
+            {
+              "id": "WT-P12",
+              "title": "Write a PHP script for User Login Authentication using HTML forms and server-side validation",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 5 (PHP)"
+            },
+            {
+              "id": "WT-P13",
+              "title": "Design an HTML form that takes username and password and validates them from the database",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": "as labelled in the CCP; content relates to Unit 5 (PHP)"
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "WT-S9",
+              "title": "Display today's date on the home page of the university website; display a simple calculator (add, subtract, multiply, divide) on the website",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S10",
+              "title": "Display all the internship information in one textbox on the website once the submit button is clicked",
+              "tool": "VS Code",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S11",
+              "title": "Apply validation in the internship form (information filled as per rule or not); apply validation on the login form",
+              "tool": "VS Code",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 5,
+          "title": "PHP",
+          "theory_topics": [
+            {
+              "id": "WT-T-U5-01",
+              "title": "PHP: Introduction, Loops and Decisions"
+            },
+            {
+              "id": "WT-T-U5-02",
+              "title": "PHP Arrays"
+            },
+            {
+              "id": "WT-T-U5-03",
+              "title": "PHP Functions"
+            },
+            {
+              "id": "WT-T-U5-04",
+              "title": "PHP Form Processing"
+            },
+            {
+              "id": "WT-T-U5-05",
+              "title": "Database Connectivity: Connecting to Server, Creating and Selecting a Database"
+            },
+            {
+              "id": "WT-T-U5-06",
+              "title": "Database Operations: Creating and Altering Tables, Inserting Data, Queries, Deleting Data, Tables and Database"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "WT-P14",
+              "title": "Write a PHP script for storing and retrieving user information from a MySQL table",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-P15",
+              "title": "Design an HTML page that takes Name, Address, Email and Mobile No. (Register.php) and store this data in MySQL database tables",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "WT-S12",
+              "title": "Internship information should be stored in a PHP variable and displayed on another web page",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": ""
+            },
+            {
+              "id": "WT-S13",
+              "title": "Create a database and tables for storing the internship information of students",
+              "tool": "VS Code, PHP, MySQL",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        }
+      ]
+    },
+    {
+      "id": "COA",
+      "name": "Computer Organization and Architecture",
+      "full_name": "Computer Organization and Architecture",
+      "course_code": "BTCS0103",
+      "units": [
+        {
+          "unit": 1,
+          "title": "Computer Structure and Register Transfer",
+          "theory_topics": [
+            {
+              "id": "COA-T-U1-01",
+              "title": "Structure of Computer and Building Blocks"
+            },
+            {
+              "id": "COA-T-U1-02",
+              "title": "Von Neumann Model and Stored Program Execution"
+            },
+            {
+              "id": "COA-T-U1-03",
+              "title": "Evolution, History and Generations of Computers"
+            },
+            {
+              "id": "COA-T-U1-04",
+              "title": "Bus Structure"
+            },
+            {
+              "id": "COA-T-U1-05",
+              "title": "Basics of RISC and CISC Architecture"
+            },
+            {
+              "id": "COA-T-U1-06",
+              "title": "Register Transfer and Macro-operations"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "COA-P1",
+              "title": "Study of Evolution of computers, history and generations of computers",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "COA-P2",
+              "title": "To study and perform register transfer operations using an 8-bit register transfer simulator",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "COA-S1",
+              "title": "Exploring Functional units of a computer system using Windows Task Manager",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 2,
+          "title": "Number Systems, Boolean Algebra and Data Representation",
+          "theory_topics": [
+            {
+              "id": "COA-T-U2-01",
+              "title": "Number Systems"
+            },
+            {
+              "id": "COA-T-U2-02",
+              "title": "Binary Codes"
+            },
+            {
+              "id": "COA-T-U2-03",
+              "title": "Basics of Boolean Algebra"
+            },
+            {
+              "id": "COA-T-U2-04",
+              "title": "SOP and POS Expressions"
+            },
+            {
+              "id": "COA-T-U2-05",
+              "title": "Simplification of Boolean Expressions"
+            },
+            {
+              "id": "COA-T-U2-06",
+              "title": "Data Representation and Fixed-Point Numbers"
+            },
+            {
+              "id": "COA-T-U2-07",
+              "title": "Floating-Point Numbers"
+            },
+            {
+              "id": "COA-T-U2-08",
+              "title": "Addition, Subtraction and Multiplication of Numbers"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "COA-P3",
+              "title": "Implementation and understanding of different number systems and performing conversions among decimal, binary, octal and hexadecimal",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "COA-S3",
+              "title": "A web-based interactive number system simulator",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "COA-S4",
+              "title": "Karnaugh Map minimization of Boolean expression using 2, 3, 4 variable maps",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 3,
+          "title": "Digital Logic, CPU Organization and Instructions",
+          "theory_topics": [
+            {
+              "id": "COA-T-U3-01",
+              "title": "Logic Family and Logic Gates"
+            },
+            {
+              "id": "COA-T-U3-02",
+              "title": "Flip-Flops"
+            },
+            {
+              "id": "COA-T-U3-03",
+              "title": "Registers and Counters"
+            },
+            {
+              "id": "COA-T-U3-04",
+              "title": "Computer Architecture vs Organization"
+            },
+            {
+              "id": "COA-T-U3-05",
+              "title": "Basic Computer Architecture and Functional Organisation"
+            },
+            {
+              "id": "COA-T-U3-06",
+              "title": "Register Organisation"
+            },
+            {
+              "id": "COA-T-U3-07",
+              "title": "Arithmetic and Logic Unit and Central Processing Unit"
+            },
+            {
+              "id": "COA-T-U3-08",
+              "title": "Instruction Formats"
+            },
+            {
+              "id": "COA-T-U3-09",
+              "title": "Instruction Types"
+            },
+            {
+              "id": "COA-T-U3-10",
+              "title": "Addressing Modes"
+            },
+            {
+              "id": "COA-T-U3-11",
+              "title": "Exception and Interrupts"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "COA-P4",
+              "title": "Study of different addressing modes while identifying each instruction, applying the appropriate EA formula and solving the given problem",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "COA-S2",
+              "title": "Design and simulate a smart parking management system using micro-operations and digital circuits",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 4,
+          "title": "Parallel Processing and Memory Organization",
+          "theory_topics": [
+            {
+              "id": "COA-T-U4-01",
+              "title": "Parallel Processing and Pipelining"
+            },
+            {
+              "id": "COA-T-U4-02",
+              "title": "Basic Concepts of Computer Memory; Processor vs Memory Speed"
+            },
+            {
+              "id": "COA-T-U4-03",
+              "title": "Types of Memories: RAM and ROM"
+            },
+            {
+              "id": "COA-T-U4-04",
+              "title": "Speed, Size and Cost of Memories"
+            },
+            {
+              "id": "COA-T-U4-05",
+              "title": "RAM Interfaces"
+            },
+            {
+              "id": "COA-T-U4-06",
+              "title": "Cache Memories"
+            },
+            {
+              "id": "COA-T-U4-07",
+              "title": "Performance Considerations"
+            },
+            {
+              "id": "COA-T-U4-08",
+              "title": "Virtual Memory"
+            },
+            {
+              "id": "COA-T-U4-09",
+              "title": "Memory Management and Memory Allocation"
+            },
+            {
+              "id": "COA-T-U4-10",
+              "title": "Associative Memory"
+            },
+            {
+              "id": "COA-T-U4-11",
+              "title": "Secondary Storage and Magnetic Surface Recording"
+            },
+            {
+              "id": "COA-T-U4-12",
+              "title": "Optical Memories"
+            },
+            {
+              "id": "COA-T-U4-13",
+              "title": "Multilevel Memories"
+            },
+            {
+              "id": "COA-T-U4-14",
+              "title": "RAID"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        },
+        {
+          "unit": 5,
+          "title": "Input/Output Organization",
+          "theory_topics": [
+            {
+              "id": "COA-T-U5-01",
+              "title": "I/O Organization and Peripheral Devices"
+            },
+            {
+              "id": "COA-T-U5-02",
+              "title": "Asynchronous Data Transfer: Strobe Control and Handshaking"
+            },
+            {
+              "id": "COA-T-U5-03",
+              "title": "Data Transfer Schemes: Programmed, Interrupt, DMA"
+            },
+            {
+              "id": "COA-T-U5-04",
+              "title": "I/O Processor and Controllers"
+            },
+            {
+              "id": "COA-T-U5-05",
+              "title": "Communication Methods"
+            },
+            {
+              "id": "COA-T-U5-06",
+              "title": "Buses, Bus Control and Bus Interfacing"
+            },
+            {
+              "id": "COA-T-U5-07",
+              "title": "Bus Arbitration"
+            },
+            {
+              "id": "COA-T-U5-08",
+              "title": "IO and System Control; IO Interface Circuits"
+            },
+            {
+              "id": "COA-T-U5-09",
+              "title": "DMA and Interrupts"
+            },
+            {
+              "id": "COA-T-U5-10",
+              "title": "Vectored Interrupts and PCI Interrupts"
+            },
+            {
+              "id": "COA-T-U5-11",
+              "title": "Standard I/O Interfaces: PCI, SCSI, USB"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        }
+      ]
+    },
+    {
+      "id": "PCC",
+      "name": "Programming using C and C++",
+      "full_name": "Programming Concepts using C and C++",
+      "course_code": "not stated in CCP",
+      "units": [
+        {
+          "unit": 1,
+          "title": "Basics of C/C++",
+          "theory_topics": [
+            {
+              "id": "PCC-T-U1-01",
+              "title": "Fundamentals of Problem Solving and Computational Thinking"
+            },
+            {
+              "id": "PCC-T-U1-02",
+              "title": "Problem Statements and Programming Needs"
+            },
+            {
+              "id": "PCC-T-U1-03",
+              "title": "Flow Charts and Algorithms for Problem Solving"
+            },
+            {
+              "id": "PCC-T-U1-04",
+              "title": "C and C++ Language, Program Structure and First Program"
+            },
+            {
+              "id": "PCC-T-U1-05",
+              "title": "Constants, Variables, Keywords, Data Types and Modifiers"
+            },
+            {
+              "id": "PCC-T-U1-06",
+              "title": "Input/Output and Scoping"
+            },
+            {
+              "id": "PCC-T-U1-07",
+              "title": "Type Conversion and sizeof Operator"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "PCC-P1",
+              "title": "Draw flowchart and write algorithm for simple interest, area of circle and rectangle",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P2",
+              "title": "Programs to demonstrate escape sequences in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P3",
+              "title": "Program to demonstrate input/output and datatypes in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P4",
+              "title": "Programs to demonstrate arithmetic, relational, logical and bitwise operators in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P5",
+              "title": "Programs to demonstrate increment/decrement and ternary operators in C",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "PCC-S1",
+              "title": "Develop a menu driven Calculator using C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S2",
+              "title": "Develop an application to calculate factorial of a positive number",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S3",
+              "title": "Develop an application for login credentials verification and OTP verification",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 2,
+          "title": "Control Structures",
+          "theory_topics": [
+            {
+              "id": "PCC-T-U2-01",
+              "title": "Introduction to Control Structures and Decision Making: if, if-else, nested if-else, ladder else-if"
+            },
+            {
+              "id": "PCC-T-U2-02",
+              "title": "Switch Statement"
+            },
+            {
+              "id": "PCC-T-U2-03",
+              "title": "Loops: for, while, do-while"
+            },
+            {
+              "id": "PCC-T-U2-04",
+              "title": "Jump Statements: continue and break"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "PCC-P6",
+              "title": "Programs to demonstrate conditional statements (if-else) in C/C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P7",
+              "title": "Program to calculate the grades of students based on marks of 5 subjects",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P8",
+              "title": "Program to demonstrate the switch case statement",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P9",
+              "title": "Programs to demonstrate unconditional jump using goto statement in C/C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P10",
+              "title": "Programs to demonstrate iterative statements (loops) in C/C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P11",
+              "title": "Program to display the table for 1-20 numbers",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "PCC-S4",
+              "title": "Develop a matrix calculator using 2D arrays in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S5",
+              "title": "Program to perform searching and sorting operations on a 1D array",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 3,
+          "title": "Arrays, Pointers & Functions",
+          "theory_topics": [
+            {
+              "id": "PCC-T-U3-01",
+              "title": "One-Dimensional and Two-Dimensional Arrays"
+            },
+            {
+              "id": "PCC-T-U3-02",
+              "title": "Pointers: Address-of (&) and Indirection (*) Operators"
+            },
+            {
+              "id": "PCC-T-U3-03",
+              "title": "Dynamic Memory Allocation: malloc, calloc, realloc, free"
+            },
+            {
+              "id": "PCC-T-U3-04",
+              "title": "Strings: Character Arrays and String Functions"
+            },
+            {
+              "id": "PCC-T-U3-05",
+              "title": "Functions in C and Passing Values"
+            },
+            {
+              "id": "PCC-T-U3-06",
+              "title": "Call by Value and Call by Reference"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "PCC-P12",
+              "title": "Programs to demonstrate the use of pointers in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P13",
+              "title": "Programs to create and use functions in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P14",
+              "title": "Programs to demonstrate operations on 1D arrays in C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P15",
+              "title": "Programs to demonstrate operations on 2D arrays (matrices) in C++",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "PCC-S6",
+              "title": "Develop a menu driven program to perform various operations on 1D arrays",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S7",
+              "title": "Store and display student or employee data using structures",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 4,
+          "title": "Structures and OOP Concepts",
+          "theory_topics": [
+            {
+              "id": "PCC-T-U4-01",
+              "title": "Structures"
+            },
+            {
+              "id": "PCC-T-U4-02",
+              "title": "Enum"
+            },
+            {
+              "id": "PCC-T-U4-03",
+              "title": "Programming Paradigms and Object-Oriented Programming"
+            },
+            {
+              "id": "PCC-T-U4-04",
+              "title": "Concept of Classes and Objects"
+            },
+            {
+              "id": "PCC-T-U4-05",
+              "title": "Constructors and Destructors"
+            },
+            {
+              "id": "PCC-T-U4-06",
+              "title": "Properties of Object-Oriented Programming"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "PCC-P16",
+              "title": "Create a Student Structure as well as an Employee Structure and display the values of its data in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P17",
+              "title": "Programs to implement class and object concept in C++",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "PCC-S8",
+              "title": "Develop a student data entry application in C/C++ using object-oriented programming concepts",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S9",
+              "title": "Create a Banking Management Application using inheritance and polymorphism",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 5,
+          "title": "Inheritance, Polymorphism & Files",
+          "theory_topics": [
+            {
+              "id": "PCC-T-U5-01",
+              "title": "Inheritance"
+            },
+            {
+              "id": "PCC-T-U5-02",
+              "title": "Polymorphism"
+            },
+            {
+              "id": "PCC-T-U5-03",
+              "title": "Files and their Types"
+            },
+            {
+              "id": "PCC-T-U5-04",
+              "title": "Methods to Work with Files"
+            },
+            {
+              "id": "PCC-T-U5-05",
+              "title": "Projects using Object-Oriented Programming and Files"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "PCC-P18",
+              "title": "Programs to implement object-oriented properties in C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P19",
+              "title": "Program to demonstrate inheritance and polymorphism in C++",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-P20",
+              "title": "Program using file handling operations in C++",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "PCC-S10",
+              "title": "Develop an application to store your data in files in C",
+              "tool": "",
+              "ccp_note": ""
+            },
+            {
+              "id": "PCC-S11",
+              "title": "Develop an application to fetch your data from files in C",
+              "tool": "",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        }
+      ]
+    },
+    {
+      "id": "SE",
+      "name": "Software Engineering",
+      "full_name": "Software Engineering",
+      "course_code": "not stated in CCP",
+      "units": [
+        {
+          "unit": 1,
+          "title": "Introduction to Software Engineering",
+          "theory_topics": [
+            {
+              "id": "SE-T-U1-01",
+              "title": "Nature of Software"
+            },
+            {
+              "id": "SE-T-U1-02",
+              "title": "Unique Nature of WebApps"
+            },
+            {
+              "id": "SE-T-U1-03",
+              "title": "Software Engineering Practice"
+            },
+            {
+              "id": "SE-T-U1-04",
+              "title": "Software Myths"
+            },
+            {
+              "id": "SE-T-U1-05",
+              "title": "Software Process and Software Development Life Cycle (SDLC)"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "SE-P1",
+              "title": "Study the SDLC phases and document each phase for a small application idea (e.g., Library Management System or Online Shopping Portal)",
+              "tool": "Case study",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P2",
+              "title": "Prepare a Software Requirements Specification (SRS) document",
+              "tool": "MS Office",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "SE-S1",
+              "title": "Write the SDLC phases for a given project and explore them",
+              "tool": "MS Word, Copilot AI",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-S2",
+              "title": "Identify and isolate the unique traits of WebApps (network transparency, content-driven nature, security vulnerabilities)",
+              "tool": "HTML, WebApps, Co-Pilot AI",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 2,
+          "title": "Software Process Models & Agile Development",
+          "theory_topics": [
+            {
+              "id": "SE-T-U2-01",
+              "title": "Generic Process Model"
+            },
+            {
+              "id": "SE-T-U2-02",
+              "title": "Prescriptive Process Models"
+            },
+            {
+              "id": "SE-T-U2-03",
+              "title": "Unified Process"
+            },
+            {
+              "id": "SE-T-U2-04",
+              "title": "What is an Agile Process"
+            },
+            {
+              "id": "SE-T-U2-05",
+              "title": "Extreme Programming"
+            },
+            {
+              "id": "SE-T-U2-06",
+              "title": "Scrum"
+            },
+            {
+              "id": "SE-T-U2-07",
+              "title": "ASD, DSDM and LSD"
+            },
+            {
+              "id": "SE-T-U2-08",
+              "title": "Agile Modelling"
+            },
+            {
+              "id": "SE-T-U2-09",
+              "title": "Agile Unified Process"
+            },
+            {
+              "id": "SE-T-U2-10",
+              "title": "Principles that Guide Each Framework Activity"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "SE-P8",
+              "title": "Simulate a Scrum process by dividing tasks into sprints for a sample project",
+              "tool": "Jira",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P10",
+              "title": "Create and maintain a product backlog and sprint backlog using tools like Trello or Jira",
+              "tool": "Jira",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "SE-S3",
+              "title": "Prepare the SRS Documents for the sample project",
+              "tool": "MS Office, Draw.io",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 3,
+          "title": "Understanding Requirements & Requirement Modelling with UML",
+          "theory_topics": [
+            {
+              "id": "SE-T-U3-01",
+              "title": "Requirements Engineering"
+            },
+            {
+              "id": "SE-T-U3-02",
+              "title": "Eliciting Requirements"
+            },
+            {
+              "id": "SE-T-U3-03",
+              "title": "Developing Use Cases"
+            },
+            {
+              "id": "SE-T-U3-04",
+              "title": "Building the Requirement Model"
+            },
+            {
+              "id": "SE-T-U3-05",
+              "title": "Scenarios"
+            },
+            {
+              "id": "SE-T-U3-06",
+              "title": "Data Modelling Concepts"
+            },
+            {
+              "id": "SE-T-U3-07",
+              "title": "Class-based Modelling"
+            },
+            {
+              "id": "SE-T-U3-08",
+              "title": "Modelling Flow, Behaviour and WebApps"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "SE-P3",
+              "title": "Design Data Flow Diagrams (DFDs) for a small system",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P4",
+              "title": "Develop Class diagrams for an object-oriented system",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "SE-S4",
+              "title": "Extract implicit and explicit requirements from non-technical stakeholders for the sample project",
+              "tool": "MS Office, Draw.io, UML",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-S5",
+              "title": "Explore UML diagrams for the case study: draw an activity diagram and use case diagram for ATM and Library Management System",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 4,
+          "title": "Design Concepts",
+          "theory_topics": [
+            {
+              "id": "SE-T-U4-01",
+              "title": "Design Model"
+            },
+            {
+              "id": "SE-T-U4-02",
+              "title": "Architectural Design"
+            },
+            {
+              "id": "SE-T-U4-03",
+              "title": "Component-Level Design"
+            },
+            {
+              "id": "SE-T-U4-04",
+              "title": "User Interface Design"
+            },
+            {
+              "id": "SE-T-U4-05",
+              "title": "WebApp Design"
+            },
+            {
+              "id": "SE-T-U4-06",
+              "title": "Design of Web Page Creation"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "SE-P5",
+              "title": "Design UML diagrams for a sample system: Use Case, Sequence and Activity Diagrams",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P6",
+              "title": "Design UML diagrams for a sample system: Activity Diagrams",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P7",
+              "title": "Create a Gantt chart for a small project using tools like MS Project, GanttProject or Excel",
+              "tool": "MS Excel",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P13",
+              "title": "Design a Web application for specific requirements of an Organization",
+              "tool": "HTML",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "SE-S6",
+              "title": "Draw an activity diagram and use case diagram for ERP system and Library System exploring Copilot",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-S7",
+              "title": "Component-Level and UI Design: design highly cohesive, loosely coupled user interface components that prioritize usability, using Artificial Intelligence",
+              "tool": "ArgoUML, Draw.io",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        },
+        {
+          "unit": 5,
+          "title": "Software Testing and Management Concepts",
+          "theory_topics": [
+            {
+              "id": "SE-T-U5-01",
+              "title": "Software Testing"
+            },
+            {
+              "id": "SE-T-U5-02",
+              "title": "W5HH Principles"
+            },
+            {
+              "id": "SE-T-U5-03",
+              "title": "Process and Project Metrics"
+            },
+            {
+              "id": "SE-T-U5-04",
+              "title": "Software Project Estimation and Scheduling"
+            }
+          ],
+          "practical_tasks": [
+            {
+              "id": "SE-P9",
+              "title": "Write a simple program following coding standards (meaningful variable names, proper indentation, commenting)",
+              "tool": "C++",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P11",
+              "title": "Develop a simple application in a group (To-Do List, Calculator or Basic Inventory Management System) covering requirements, design, coding, testing and documentation",
+              "tool": "C++",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P12",
+              "title": "Develop a simple application in a group (e.g., Inventory Management System) covering all phases",
+              "tool": "C++",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P14",
+              "title": "Design the Software estimation and project planning",
+              "tool": "MS Excel",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-P15",
+              "title": "Design the Software estimation and project planning for a particular application",
+              "tool": "MS Excel",
+              "ccp_note": ""
+            }
+          ],
+          "skill_tasks": [
+            {
+              "id": "SE-S8",
+              "title": "Testing: perform Unit testing",
+              "tool": "Selenium",
+              "ccp_note": ""
+            },
+            {
+              "id": "SE-S9",
+              "title": "Estimate Resources, Effort, Schedule and Cost of Development for a given Live Project-1",
+              "tool": "Document file",
+              "ccp_note": ""
+            }
+          ],
+          "practical_skill_to_be_designed_by_builder": false
+        }
+      ]
+    },
+    {
+      "id": "AIE",
+      "name": "AI Engineering",
+      "full_name": "AI Engineering",
+      "course_code": "not stated in syllabus",
+      "units": [
+        {
+          "unit": 1,
+          "title": "AI Workloads and Cloud AI Services",
+          "theory_topics": [
+            {
+              "id": "AIE-T-U1-01",
+              "title": "AI Workloads and Types: Training, Inference and Data Processing"
+            },
+            {
+              "id": "AIE-T-U1-02",
+              "title": "Cloud-based AI Services (e.g., Azure Cognitive Services)"
+            },
+            {
+              "id": "AIE-T-U1-03",
+              "title": "AI Workloads in Cloud Environments"
+            },
+            {
+              "id": "AIE-T-U1-04",
+              "title": "Identifying AI Workload Types for Various Applications"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        },
+        {
+          "unit": 2,
+          "title": "Machine Learning Fundamentals",
+          "theory_topics": [
+            {
+              "id": "AIE-T-U2-01",
+              "title": "Introduction to Machine Learning (ML)"
+            },
+            {
+              "id": "AIE-T-U2-02",
+              "title": "Types of ML: Supervised, Unsupervised and Reinforcement Learning"
+            },
+            {
+              "id": "AIE-T-U2-03",
+              "title": "Machine Learning Models and Algorithms"
+            },
+            {
+              "id": "AIE-T-U2-04",
+              "title": "The Machine Learning Lifecycle: Data, Model Training, Evaluation"
+            },
+            {
+              "id": "AIE-T-U2-05",
+              "title": "Introduction to Azure Machine Learning"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        },
+        {
+          "unit": 3,
+          "title": "Prompt Engineering",
+          "theory_topics": [
+            {
+              "id": "AIE-T-U3-01",
+              "title": "Prompt Engineering"
+            },
+            {
+              "id": "AIE-T-U3-02",
+              "title": "Best Practices for Prompt Creation"
+            },
+            {
+              "id": "AIE-T-U3-03",
+              "title": "Common Prompt Engineering Tools"
+            },
+            {
+              "id": "AIE-T-U3-04",
+              "title": "Best Practices for Effective Prompts"
+            },
+            {
+              "id": "AIE-T-U3-05",
+              "title": "Exploring Prompt Engineering in Generative AI"
+            },
+            {
+              "id": "AIE-T-U3-06",
+              "title": "Understanding Large Language Models and their Applications"
+            },
+            {
+              "id": "AIE-T-U3-07",
+              "title": "Introduction to Prompt Engineering and Guiding Outputs"
+            },
+            {
+              "id": "AIE-T-U3-08",
+              "title": "Responsible AI Practices in accordance with Microsoft's Guidelines"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        },
+        {
+          "unit": 4,
+          "title": "ChatGPT and Advanced Prompting",
+          "theory_topics": [
+            {
+              "id": "AIE-T-U4-01",
+              "title": "Understanding ChatGPT and Advanced Prompting Techniques"
+            },
+            {
+              "id": "AIE-T-U4-02",
+              "title": "Building Context and Personality in ChatGPT"
+            },
+            {
+              "id": "AIE-T-U4-03",
+              "title": "Understanding Complex Prompt Patterns, including Gameplay Patterns"
+            },
+            {
+              "id": "AIE-T-U4-04",
+              "title": "Fine-tuning ChatGPT Output Across Various Fields and Tasks"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        },
+        {
+          "unit": 5,
+          "title": "MongoDB",
+          "theory_topics": [
+            {
+              "id": "AIE-T-U5-01",
+              "title": "MongoDB Basics"
+            },
+            {
+              "id": "AIE-T-U5-02",
+              "title": "Documents, Collections and Databases"
+            },
+            {
+              "id": "AIE-T-U5-03",
+              "title": "Query Language"
+            },
+            {
+              "id": "AIE-T-U5-04",
+              "title": "Installation and The Mongo Shell"
+            },
+            {
+              "id": "AIE-T-U5-05",
+              "title": "CRUD Operations: Create"
+            },
+            {
+              "id": "AIE-T-U5-06",
+              "title": "CRUD Operations: Read and Projection"
+            },
+            {
+              "id": "AIE-T-U5-07",
+              "title": "CRUD Operations: Update"
+            },
+            {
+              "id": "AIE-T-U5-08",
+              "title": "CRUD Operations: Delete"
+            },
+            {
+              "id": "AIE-T-U5-09",
+              "title": "Aggregate"
+            },
+            {
+              "id": "AIE-T-U5-10",
+              "title": "MongoDB Node.js Driver"
+            },
+            {
+              "id": "AIE-T-U5-11",
+              "title": "Schema Initialization"
+            },
+            {
+              "id": "AIE-T-U5-12",
+              "title": "Reading from MongoDB"
+            },
+            {
+              "id": "AIE-T-U5-13",
+              "title": "Writing to MongoDB"
+            }
+          ],
+          "practical_tasks": [],
+          "skill_tasks": [],
+          "practical_skill_to_be_designed_by_builder": true
+        }
+      ]
+    }
+  ]
+}

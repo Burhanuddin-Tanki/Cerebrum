@@ -42,11 +42,11 @@ development_status:
   1-3-admin-login-at-admin: review
   epic-1-retrospective: optional
 
-  epic-2: backlog
-  2-1-animated-home-page-subject-dashboard: backlog
-  2-2-unit-quiz-type-topic-navigation: backlog
-  2-3-quiz-engine-question-generation-serving: backlog
-  2-4-mcq-subjective-quiz-taking-submission: backlog
+  epic-2: in-progress
+  2-1-animated-home-page-subject-dashboard: review
+  2-2-unit-quiz-type-topic-navigation: review
+  2-3-quiz-engine-question-generation-serving: review
+  2-4-mcq-subjective-quiz-taking-submission: review
   epic-2-retrospective: optional
 
   epic-3: backlog

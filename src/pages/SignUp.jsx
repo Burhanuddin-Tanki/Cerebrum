@@ -41,7 +41,7 @@ export default function SignUp() {
   return (
     <div className="page-center">
       <div className="auth-box">
-        <span className="logo">⚡ Cerebrum</span>
+        <Link to="/" className="logo" style={{ textDecoration: 'none' }}>🧠 Cerebrum</Link>
         <h1>Create account</h1>
         <p className="subtitle">Start acing your exams.</p>
         <div className="card">
